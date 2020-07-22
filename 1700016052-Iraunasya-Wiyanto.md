@@ -19,5 +19,7 @@
 
 ![image](https://user-images.githubusercontent.com/43957606/88158095-ce052c80-cc35-11ea-968a-73ee154fe849.png)
 
+Data dapat di akses melalui https://whoisarvian.github.io/maplinker.github.io/
+
 ![image](https://user-images.githubusercontent.com/43957606/88158171-e5441a00-cc35-11ea-9443-bd01068e6102.png)
 

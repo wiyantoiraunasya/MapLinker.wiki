@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/43957606/88157731-56370200-cc35-11ea-91c6-cf402a2f8e35.png)
 
 # Menyiapkan Data JSON
-> Dari data ROW yang sudah didapat, lalu measukkan data tersebut kedalam file data.json pada project Peta Indonesia di MapLinker. Provinsi Jawa tengah memiliki “ID” : 6  dengan “kode”: 3329
+> Dari data ROW yang sudah didapat, lalu measukkan data tersebut kedalam file data.json pada project Peta Indonesia di MapLinker. Provinsi Jawa tengah memiliki _“ID” : 6_  dengan _“kode”: 3329_
 
 ![image](https://user-images.githubusercontent.com/43957606/88157865-7d8dcf00-cc35-11ea-9c7b-ef3f74bc6bee.png)
 
@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/43957606/88157966-a1e9ab80-cc35-11ea-9bea-312163113343.png)
 
-> Tampilan data Jumlah Sekolah Luar Biasa (SLB) di Jawa Tengah yang berhasil di Visualisasikan.
+# Tampilan data Jumlah Sekolah Luar Biasa (SLB) di Jawa Tengah yang berhasil di Visualisasikan.
 
 ![image](https://user-images.githubusercontent.com/43957606/88158095-ce052c80-cc35-11ea-968a-73ee154fe849.png)
 
